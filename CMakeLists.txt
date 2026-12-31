@@ -37,3 +37,8 @@ target_link_libraries(test_particles PRIVATE metal_core)
 target_compile_definitions(test_particles PRIVATE
     TINLAB_SHADER_DIR="${CMAKE_CURRENT_SOURCE_DIR}/shaders"
 )
+
+# testing stuff
+enable_testing()
+add_test(NAME shared_arena COMMAND test_shared_arena)
+add_test(NAME particles COMMAND test_particles)
