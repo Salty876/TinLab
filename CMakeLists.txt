@@ -29,3 +29,11 @@ add_executable(test_shared_arena
     tests/test_shared_arena.cpp
 )
 target_link_libraries(test_shared_arena PRIVATE metal_core)
+
+add_executable(test_particles
+    tests/test_particles.cpp
+)
+target_link_libraries(test_particles PRIVATE metal_core)
+target_compile_definitions(test_particles PRIVATE
+    TINLAB_SHADER_DIR="${CMAKE_CURRENT_SOURCE_DIR}/shaders"
+)
